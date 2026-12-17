@@ -1,0 +1,52 @@
+
+[
+  {
+    "id": 1,
+    "title": "HTML + CSS do zero",
+    "institution": "Instituição Exemplo",
+    "modality": "Online",
+    "status": "open",
+    "certificate": "not_informed",
+    "category": "programacao",
+    "level": "beginner",
+    "lastVerifiedAt": "2026-11-28",
+    "enrollmentUrl": "https://exemplo.com.br/curso-html"
+  },
+  {
+    "id": 2,
+    "title": "UX Design na prática",
+    "institution": "Instituição Exemplo",
+    "modality": "Online",
+    "status": "open",
+    "certificate": "free",
+    "category": "design",
+    "level": "beginner",
+    "lastVerifiedAt": "2026-11-28",
+    "enrollmentUrl": "https://exemplo.com.br/curso-ux"
+  },
+  {
+    "id": 3,
+    "title": "Dados sem mistério",
+    "institution": "Instituição Exemplo",
+    "modality": "Híbrido",
+    "status": "soon",
+    "certificate": "paid",
+    "category": "dados",
+    "level": "beginner",
+    "lastVerifiedAt": "2026-11-27",
+    "enrollmentUrl": "https://exemplo.com.br/curso-dados"
+  },
+  {
+    "id": 4,
+    "title": "Python para iniciantes",
+    "institution": "Instituição Exemplo",
+    "modality": "Presencial",
+    "status": "closed",
+    "certificate": "free",
+    "category": "programacao",
+    "level": "beginner",
+    "lastVerifiedAt": "2026-11-20",
+    "enrollmentUrl": "https://exemplo.com.br/curso-python"
+  }
+]
+  

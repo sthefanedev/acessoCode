@@ -1,0 +1,147 @@
+.header {
+  width: 100%;
+  background-color: #091a2e;
+  padding: 18px 5%;
+  border-bottom: 1px solid rgba(86, 199, 245, 0.12);
+  position: relative;
+  z-index: 10;
+}
+
+.header-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #eaf3ff;
+  text-decoration: none;
+  font-size: 23px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.header-icon {
+  color: #56c7f5;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 28px;
+}
+
+.header-nav a {
+  color: #b8cadd;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: color 0.25s ease;
+}
+
+.header-nav a:hover,
+.header-nav a.active {
+  color: #56c7f5;
+}
+
+.header-nav .favorites-nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.favorites-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 21px;
+  height: 21px;
+  padding: 0 6px;
+  border-radius: 50px;
+  background-color: #56c7f5;
+  color: #091a2e;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.header-nav a.active .favorites-badge {
+  background-color: #eaf3ff;
+  color: #091a2e;
+}
+
+/* Tablet */
+@media (max-width: 1000px) {
+  .header-container {
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .header-nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+}
+
+/* Celular */
+@media (max-width: 600px) {
+  .header {
+    padding: 18px 16px;
+  }
+
+  .header-logo {
+    font-size: 21px;
+  }
+
+  .header-nav {
+    gap: 15px;
+  }
+
+  .header-nav a {
+    font-size: 13px;
+  }
+}
+
+
+.header-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 20px;
+  border-radius: 30px;
+  background-color: #56c7f5;
+  color: #091a2e;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.header-cta:hover {
+  background-color: #8bdcff;
+  color: #091a2e;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 1000px) {
+  .header-container {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 600px) {
+  .header-cta {
+    padding: 10px 17px;
+  }
+}

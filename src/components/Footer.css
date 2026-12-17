@@ -1,0 +1,21 @@
+.footer {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 25px 5%;
+    background-color: #091a2e;
+    border-top: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .footer-brand {
+    color: #a9bfd3;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+  }
+  
+  .footer-brand strong {
+    color: #56c7f5;
+    font-weight: 700;
+  }

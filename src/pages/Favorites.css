@@ -1,0 +1,48 @@
+.favorites-page {
+    width: min(1100px, 90%);
+    margin: 50px auto;
+  }
+  
+  .favorites-page h1 {
+    color: #820219;
+    margin-bottom: 12px;
+  }
+  
+  .favorites-description {
+    color: #765F50;
+    margin-bottom: 30px;
+  }
+  
+  .favorites-count {
+    color: #765F50;
+    font-weight: 600;
+    margin-bottom: 20px;
+  }
+  
+  .favorites-empty {
+    background: #F2E9D8;
+    padding: 40px 25px;
+    border-radius: 12px;
+    text-align: center;
+  }
+  
+  .favorites-empty h2 {
+    color: #820219;
+    margin-bottom: 12px;
+  }
+  
+  .favorites-empty p {
+    color: #765F50;
+    line-height: 1.6;
+  }
+  
+  @media (max-width: 600px) {
+    .favorites-page {
+      margin: 30px auto;
+    }
+  
+    .favorites-empty {
+      padding: 30px 18px;
+    }
+  }
+  
